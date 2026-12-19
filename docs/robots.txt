@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rishinkalra.github.io/broadside-web/sitemap.xml
+Sitemap: https://broadside.rishinkalra.com/sitemap.xml

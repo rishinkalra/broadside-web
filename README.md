@@ -1,7 +1,7 @@
 # Broadside website
 
 Home, help and privacy pages for **Broadside: Naval Battle** (iPhone, Android coming), served by GitHub Pages from
-`docs/` at https://rishinkalra.github.io/broadside-web/. Plain HTML and CSS, no build step, no analytics.
+`docs/` at https://broadside.rishinkalra.com/. Plain HTML and CSS, no build step, no analytics.
 
 - `docs/privacy/` is the privacy policy linked from the stores. Update its date when it changes.
 - `docs/support/` is the App Store support URL. Its wording follows the app's own labels.
